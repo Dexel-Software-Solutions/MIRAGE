@@ -1,0 +1,85 @@
+{
+  "generated_at": "2026-04-15T06:01:09.124001",
+  "summary": {
+    "unique_attackers": 3,
+    "total_events": 4
+  },
+  "attackers": [
+    {
+      "ip": "185.220.101.45",
+      "country": "Unknown",
+      "org": "Unknown",
+      "risk_score": 60.0,
+      "risk_label": "HIGH",
+      "techniques": [
+        "T1078.001"
+      ],
+      "hits": 2,
+      "hostname": "tor-exit-45.for-privacy.net",
+      "first_seen": "2026-04-15T06:01:05.644835",
+      "last_seen": "2026-04-15T06:01:05.735888"
+    },
+    {
+      "ip": "45.33.32.156",
+      "country": "Unknown",
+      "org": "Unknown",
+      "risk_score": 60.0,
+      "risk_label": "HIGH",
+      "techniques": [
+        "T1190"
+      ],
+      "hits": 1,
+      "hostname": "scanme.nmap.org",
+      "first_seen": "2026-04-15T06:01:05.722275",
+      "last_seen": "2026-04-15T06:01:05.722277"
+    },
+    {
+      "ip": "192.241.235.82",
+      "country": "Unknown",
+      "org": "Unknown",
+      "risk_score": 50.0,
+      "risk_label": "HIGH",
+      "techniques": [
+        "T1190"
+      ],
+      "hits": 1,
+      "hostname": "",
+      "first_seen": "2026-04-15T06:01:05.837718",
+      "last_seen": "2026-04-15T06:01:05.837721"
+    }
+  ],
+  "events": [
+    {
+      "timestamp": "2026-04-15T06:01:05.838809",
+      "attacker_ip": "192.241.235.82",
+      "service": "http",
+      "port": 8080,
+      "technique": "T1190 \u2013 Exploit Public-Facing Application",
+      "payload": "method=GET path=/.env ua=Go-http-client/1.1 body="
+    },
+    {
+      "timestamp": "2026-04-15T06:01:05.738141",
+      "attacker_ip": "185.220.101.45",
+      "service": "ftp",
+      "port": 2121,
+      "technique": "T1078.001 \u2013 Valid Accounts: Default Accounts",
+      "payload": "username=anonymous password=anon@anon.com"
+    },
+    {
+      "timestamp": "2026-04-15T06:01:05.723639",
+      "attacker_ip": "45.33.32.156",
+      "service": "http",
+      "port": 8080,
+      "technique": "T1190 \u2013 Exploit Public-Facing Application",
+      "payload": "method=POST path=/admin/login ua=sqlmap/1.7 body=SELECT * FROM users"
+    },
+    {
+      "timestamp": "2026-04-15T06:01:05.646693",
+      "attacker_ip": "185.220.101.45",
+      "service": "ssh",
+      "port": 2222,
+      "technique": "T1078.001 \u2013 Valid Accounts: Default Accounts",
+      "payload": "username=root password=toor"
+    }
+  ]
+}
